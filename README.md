@@ -7,6 +7,13 @@ MotivatR is a small desk pet i made for Hack Club Forge. The idea came to me whe
 - Buzzer
 - 0.96 OLED display
 
+## Assembly
+- Buy the pcb and all the parts from the bom
+- Assemble the pcb with all the parts
+- Download and print the case 
+- Assembly for the case is pretty straight forward you put the small part inside the bigger part and seal it with super glue to keep it shut.
+
+
 ## BOM 
 <table>
   <thead>
